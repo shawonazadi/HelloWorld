@@ -28,7 +28,7 @@ class MainActivity : AppCompatActivity() {
         val button2 = findViewById<Button>(R.id.button2)
 
         button.setOnClickListener {
-            textView.text = "Button Clicked!"
+            textView.text = "Hello from FT1Branch!"
         }
         button2.setOnClickListener {
             textView.setTextColor(Color.RED)
