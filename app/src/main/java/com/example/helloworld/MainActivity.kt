@@ -2,6 +2,7 @@
 package com.example.helloworld
 
 import android.os.Bundle
+import android.graphics.Color
 import android.widget.Button
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
@@ -24,9 +25,13 @@ class MainActivity : AppCompatActivity() {
 
         val textView = findViewById<TextView>(R.id.textView)
         val button = findViewById<Button>(R.id.button1)
+        val button2 = findViewById<Button>(R.id.button2)
 
         button.setOnClickListener {
             textView.text = "Button Clicked!"
+        }
+        button2.setOnClickListener {
+            textView.setTextColor(Color.RED)
         }
     }
 }
