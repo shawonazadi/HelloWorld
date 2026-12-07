@@ -9,6 +9,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import android.widget.LinearLayout
 
 class MainActivity : AppCompatActivity() {
 
@@ -26,12 +27,17 @@ class MainActivity : AppCompatActivity() {
         val textView = findViewById<TextView>(R.id.textView)
         val button = findViewById<Button>(R.id.button1)
         val button2 = findViewById<Button>(R.id.button2)
-
+        val button3 = findViewById<Button>(R.id.button3)
         button.setOnClickListener {
-            textView.text = "Hello from FT1Branch!"
+            textView.text = getString(R.string.button_clicked)
         }
         button2.setOnClickListener {
             textView.setTextColor(Color.RED)
+        }
+
+        button3.setOnClickListener {
+            findViewById<LinearLayout>(R.id.main)
+                .setBackgroundColor(Color.YELLOW)
         }
     }
 }
