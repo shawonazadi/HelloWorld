@@ -35,7 +35,6 @@ class MainActivity : AppCompatActivity() {
             textView.setTextColor(Color.RED)
         }
 
-        //Code for revert
         button3.setOnClickListener {
             findViewById<LinearLayout>(R.id.main)
                 .setBackgroundColor(Color.YELLOW)
